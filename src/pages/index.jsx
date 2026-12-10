@@ -9,7 +9,7 @@ function LoginPage() {
           Se connecter
         </h1>
 
-        <LoginForm />
+        <LoginForm />        
 
       </div>
     </main>
