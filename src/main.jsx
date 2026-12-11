@@ -6,13 +6,18 @@ import './index.css'
 import Header from './components/layout/Header.jsx'
 import WebRoutes from './routes/web.jsx'
 import NavbarGDS from './components/layout/Navbar.jsx'
+import AuthProvider from './contexts/AuthProvider.jsx'
 
 createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <BrowserRouter>
-      <Header />
-      <NavbarGDS/>
-      <WebRoutes />
-    </BrowserRouter>
-  </StrictMode>,
+    <StrictMode>
+        <BrowserRouter>
+
+            <AuthProvider>
+                <Header />
+                <NavbarGDS />
+                <WebRoutes />
+            </AuthProvider>
+
+        </BrowserRouter>
+    </StrictMode>
 )

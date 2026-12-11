@@ -1,5 +1,6 @@
 import Form from 'react-bootstrap/Form'
 import Button from 'react-bootstrap/Button'
+import { Link } from 'react-router'
 
 function InscriptionForm(){
     return (
@@ -61,6 +62,13 @@ function InscriptionForm(){
             >
                 S'inscrire
             </Button>
+            
+            <p className="text-center mt-3">
+                Pas encore de compte ?{' '}
+                <Link to="/login" className="text-success">
+                Créer un compte
+                </Link>
+            </p>
         </Form>
     )
 }
