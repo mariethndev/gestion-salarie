@@ -1,7 +1,7 @@
 import { Routes, Route } from 'react-router'
 import LoginPage from '../pages/index.jsx'
 import InscriptionForm from '../components/form/Inscription.jsx'
-import SalarieTable from '../components/table/SalarieTable.jsx'
+import ListeSalarie from '../components/layout/ListeSalarie.jsx'
 
 function WebRoutes() {
   return (
@@ -22,8 +22,8 @@ function WebRoutes() {
       />
 
       <Route 
-        path='/listeSalarie'
-        element={<SalarieTable/>}
+        path="/listeSalarie" 
+        element={<ListeSalarie />} 
       />
     </Routes>
   )
