@@ -1,6 +1,6 @@
 import { Routes, Route } from 'react-router'
 import LoginPage from '../pages/index.jsx'
-import InscriptionForm from '../components/form/Inscription.jsx'
+import InscriptionPage from '../pages/inscription.jsx'
 import ListeSalarie from '../pages/salarie/ListeSalarie.jsx'
 import { Navigate } from 'react-router'
 import { useContext } from 'react'
@@ -22,11 +22,10 @@ const { isAuthenticated } = useContext(AuthContext)
         element={<LoginPage />}
       />
 
-      <Route 
-        path='/inscription'
-        element={<InscriptionForm/>}
+      <Route
+          path="/inscription"
+          element={<InscriptionPage />}
       />
-
     <Route
         path="/listeSalarie"
         element={<ListeSalarie />}

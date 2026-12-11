@@ -7,7 +7,7 @@ function InscriptionForm(){
         <Form className='mx-auto p-3 m-4'>
             <Form.Group>
                 <Form.Label>
-                    Prénom
+                    Prénom <span className="text-danger">*</span>
                 </Form.Label>
                 <Form.Control
                     type="text"
@@ -19,7 +19,7 @@ function InscriptionForm(){
             
             <Form.Group>
                 <Form.Label>
-                    Nom
+                    Nom <span className="text-danger">*</span>
                 </Form.Label>
 
                 <Form.Control
@@ -32,7 +32,7 @@ function InscriptionForm(){
 
             <Form.Group>
                 <Form.Label>
-                    Mot de passe
+                    Mot de passe <span className="text-danger">*</span>
                  </Form.Label>
 
                 <Form.Control
@@ -45,7 +45,7 @@ function InscriptionForm(){
 
             <Form.Group>
                 <Form.Label>
-                    Email
+                    Email <span className="text-danger">*</span>
                 </Form.Label>
                 <Form.Control
                     type="email"
@@ -60,13 +60,13 @@ function InscriptionForm(){
                 variant='success'
                 className='w-100'
             >
-                S'inscrire
+                S'inscrire 
             </Button>
             
             <p className="text-center mt-3">
-                Pas encore de compte ?{' '}
+                Déjà un compte ?{' '}
                 <Link to="/login" className="text-success">
-                Créer un compte
+                Se connecter
                 </Link>
             </p>
         </Form>
