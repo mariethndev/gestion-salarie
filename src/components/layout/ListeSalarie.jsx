@@ -4,7 +4,9 @@ function ListeSalarie() {
     return (
         <main className="container mt-4">
 
-            <h1 className="text-center mb-4">
+            <h1 
+            className="text-center mb-4"
+            href="#listedessalaries">
                 Liste des salariés
             </h1>
 
