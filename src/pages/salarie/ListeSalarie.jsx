@@ -2,10 +2,16 @@ import SalarieTable from '../../components/table/SalarieTable.jsx'
 import FiltrerButton from '../../components/button/FiltrerButton.jsx'
 import FiltrerModal from '../../components/modal/FiltrerModal.jsx'
 import { useState } from 'react'
+import { afficherSalaries } from '../../controllers/salarieController.js'
 
 function ListeSalarie() {
 
     const [isShowModal, setShowModal] = useState(false)
+
+    const [filtres, setFiltres] = useState({
+        contrat: "",
+        statut: ""
+    })
 
     function handleOpen() {
         setShowModal(true)
@@ -14,6 +20,27 @@ function ListeSalarie() {
     function handleClose() {
         setShowModal(false)
     }
+
+    function handleFilter(criteres) {
+        setFiltres(criteres)
+        setShowModal(false)
+    }
+
+    const salaries = afficherSalaries()
+
+    const salariesFiltres = salaries.filter((salarie) => {
+
+        const contratValide =
+            filtres.contrat === "" ||
+            salarie.contrat === filtres.contrat
+
+        const statutValide =
+            filtres.statut === "" ||
+            salarie.statut === filtres.statut
+
+        return contratValide && statutValide
+
+    })
 
     return (
         <main className="container mt-4">
@@ -26,11 +53,12 @@ function ListeSalarie() {
                 <FiltrerButton onClick={handleOpen} />
             </div>
 
-            <SalarieTable />
+            <SalarieTable salaries={salariesFiltres} />
 
             <FiltrerModal
                 show={isShowModal}
                 onHide={handleClose}
+                onApply={handleFilter}
             />
 
         </main>

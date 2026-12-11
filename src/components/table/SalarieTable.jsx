@@ -1,10 +1,6 @@
 import Table from 'react-bootstrap/Table'
-import { afficherSalaries } from '../../controllers/salarieController.js'
 
-function SalarieTable() {
-
-    const salaries = afficherSalaries()
-
+function SalarieTable({ salaries }) {
     return (
         <Table 
           striped bordered hover
