@@ -1,12 +1,10 @@
-import SalarieTable from '../table/SalarieTable.jsx'
+import SalarieTable from '../../components/table/SalarieTable.jsx'
 
 function ListeSalarie() {
     return (
         <main className="container mt-4">
 
-            <h1 
-            className="text-center mb-4"
-            href="#listedessalaries">
+            <h1 className="text-center mb-4">
                 Liste des salariés
             </h1>
 
