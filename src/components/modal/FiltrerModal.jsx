@@ -1,19 +1,23 @@
 import Modal from 'react-bootstrap/Modal'
 import Button from 'react-bootstrap/Button'
 import Form from 'react-bootstrap/Form'
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 
 function FiltrerModal({ show, onHide, onApply }) {
 
     const [contrat, setContrat] = useState("")
     const [statut, setStatut] = useState("")
 
-function handleApply() {
-    onApply({
-        contrat: contrat,
-        statut: statut
-    })
-}
+    useEffect(() => {
+
+    }, [])
+
+    function handleApply() {
+        onApply({
+            contrat: contrat,
+            statut: statut
+        })
+    }
 
     return (
     <Modal show={show} onHide={onHide}>

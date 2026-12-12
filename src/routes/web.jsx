@@ -5,7 +5,7 @@ import ListeSalarie from '../pages/salarie/ListeSalarie.jsx'
 import { Navigate } from 'react-router'
 import { useContext } from 'react'
 import { AuthContext } from '../contexts/AuthContext.js'
-
+import Utilisateurs from '../pages/utilisateurs.jsx'
 function WebRoutes() {
       
 const { isAuthenticated } = useContext(AuthContext)
@@ -39,6 +39,12 @@ const { isAuthenticated } = useContext(AuthContext)
                 : <Navigate to="/login" replace />
         }
     />
+
+    <Route 
+      path="/utilisateurs" 
+      element={<Utilisateurs />} 
+    />
+
     </Routes>
   )
 }
